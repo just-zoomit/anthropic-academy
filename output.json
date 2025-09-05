@@ -1,0 +1,44 @@
+[
+  {
+    "output": "Based on the athlete's information and guidelines, here's a tailored meal plan for an ultra-marathon training athlete with gluten-free and high protein requirements:\n\nUltra-Marathon Training Meal Plan - Gluten-Free, High Protein\n\nDaily Caloric Target: 3,500 calories\nMacronutrient Breakdown:\n- Protein: 210g (24%)\n- Carbohydrates: 455g (52%)\n- Fats: 130g (34%)\n\nMeal 1 - Breakfast (6:30 AM) - 700 calories\n- Quinoa breakfast bowl (250g)\n  - Quinoa (150g)\n  - Eggs (100g, 2 large eggs)\n- Almond butter (30g)\n- Mixed berries (100g)\n- Chia seeds (20g)\nMacros: Protein 45g, Carbs 80g, Fat 35g\n\nMeal 2 - Mid-Morning Snack (9:30 AM) - 500 calories\n- Protein smoothie\n  - Whey protein isolate (40g)\n  - Banana (150g)\n  - Spinach (50g)\n  - Almond milk (200g)\n- Mixed nuts (30g)\nMacros: Protein 40g, Carbs 60g, Fat 25g\n\nMeal 3 - Lunch (12:30 PM) - 800 calories\n- Grilled chicken breast (200g)\n- Sweet potato (250g)\n- Roasted mixed vegetables (300g)\n- Olive oil dressing (30g)\n- Pumpkin seeds (20g)\nMacros: Protein 55g, Carbs 100g, Fat 35g\n\nMeal 4 - Post-Workout (3:30 PM) - 550 calories\n- Salmon (150g)\n- Quinoa (100g)\n- Avocado (100g)\n- Green salad (100g)\nMacros: Protein 40g, Carbs 50g, Fat 30g\n\nMeal 5 - Dinner (7:00 PM) - 700 calories\n- Grass-fed beef tenderloin (200g)\n- Cauliflower rice (200g)\n- Roasted Brussels sprouts (200g)\n- Almond slivers (30g)\nMacros: Protein 50g, Carbs 70g, Fat 40g\n\nMeal 6 - Evening Snack (9:30 PM) - 250 calories\n- Greek yogurt (150g)\n- Mixed berries (50g)\n- Chia seeds (15g)\nMacros: Protein 20g, Carbs 25g, Fat 10g\n\nTotal Daily Intake:\n- Calories: 3,500\n- Protein: 250g\n- Carbohydrates: 385g\n- Fat: 175g\n\nKey Considerations:\n- 100% Gluten-free\n- High protein sources\n- Complex carbohydrates for endurance\n- Balanced macronutrient profile\n- Supports ultra-marathon training\n\nHydration: 4-5 liters of water daily\nElectrolyte supplementation recommended\n\nBudget Tips:\n- Buy proteins in bulk\n- Choose seasonal vegetables\n- Use frozen berries\n- Look for sales on high-quality proteins\n\nNotes:\n- Timing of meals crucial for training recovery\n- Adjust portions based on training intensity\n- Consult sports nutritionist for personalized advice",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180",
+        "weight": "75",
+        "goal": "Ultra-marathon training nutrition plan",
+        "restrictions": "Gluten-free, high protein preference"
+      },
+      "solution_criteria": [
+        "Provide 3000-3500 daily calories",
+        "Include balanced macronutrient distribution for endurance",
+        "Accommodate gluten-free dietary requirement",
+        "Support high-intensity training nutritional needs"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Test the meal plan generation with an athlete training for an ultra-marathon with specific high-calorie, endurance-focused nutritional requirements"
+    },
+    "score": 9,
+    "reasoning": "The solution comprehensively addresses all mandatory requirements with a meticulously structured meal plan. It provides exact caloric intake, balanced macronutrient distribution, gluten-free options, and specific meal timing tailored to high-intensity endurance training. While not perfect, it meets all core criteria with professional-level nutritional planning."
+  },
+  {
+    "output": "Based on the provided athlete information and guidelines, here's a comprehensive vegan meal plan:\n\nVegan Athlete Meal Plan for Muscle Maintenance\n\nDaily Caloric Target: 3,250 calories\nMacronutrient Breakdown:\n- Protein: 195g (24%)\n- Carbohydrates: 405g (50%)\n- Fats: 125g (34%)\n\nMeal 1 - Breakfast (7:00 AM) - 675 calories\n- Hemp protein overnight oats (250g)\n  - Rolled oats (150g)\n  - Hemp protein powder (40g)\n  - Almond milk (100g)\n- Mixed seeds blend (30g)\n  - Pumpkin seeds\n  - Sunflower seeds\n  - Hemp seeds\n- Fresh blueberries (100g)\nMacros: Protein 50g, Carbs 80g, Fat 28g\n\nMeal 2 - Mid-Morning Snack (10:00 AM) - 450 calories\n- Green protein smoothie\n  - Pea protein powder (35g)\n  - Spinach (80g)\n  - Banana (150g)\n  - Almond butter (25g)\n- Raw cashews (30g)\nMacros: Protein 40g, Carbs 55g, Fat 25g\n\nMeal 3 - Lunch (1:00 PM) - 725 calories\n- Quinoa power bowl\n  - Quinoa (200g)\n  - Roasted vegetables (300g)\n  - Seitan (120g)\n- Avocado (100g)\n- Nutritional yeast (15g)\nMacros: Protein 45g, Carbs 95g, Fat 32g\n\nMeal 4 - Post-Workout (4:00 PM) - 525 calories\n- Recovery shake\n  - Pea protein powder (40g)\n  - Coconut milk (150g)\n  - Banana (100g)\n- Rice cakes (50g)\n- Almond butter (25g)\nMacros: Protein 38g, Carbs 70g, Fat 22g\n\nMeal 5 - Dinner (7:00 PM) - 675 calories\n- Grain and protein bowl\n  - Brown rice (200g)\n  - Roasted tofu alternative (150g)\n  - Mixed vegetables (250g)\n- Tahini dressing (30g)\n- Nutritional yeast (10g)\nMacros: Protein 42g, Carbs 85g, Fat 25g\n\nMeal 6 - Evening Snack (9:30 PM) - 200 calories\n- Seed and nut mix\n  - Walnuts (25g)\n  - Pumpkin seeds (20g)\n  - Hemp seeds (15g)\nMacros: Protein 10g, Carbs 10g, Fat 18g\n\nTotal Daily Intake:\n- Calories: 3,250\n- Protein: 225g\n- Carbohydrates: 395g\n- Fat: 150g\n\nKey Considerations:\n- Avoids soy protein\n- Minimizes legume intake\n- Diverse protein sources\n- Nutrient-dense whole foods\n- Supports muscle maintenance\n\nBudget Tips:\n- Buy seeds and nuts in bulk\n- Use frozen vegetables\n- Purchase protein powders in larger quantities\n- Choose seasonal produce\n\nHydration: 3-4 liters of water daily\n\nNotes:\n- Individual metabolism varies\n- Consult nutritionist for personalized advice\n- Monitor body response and energy levels\n\nThis meal plan is carefully crafted to meet the specific dietary restrictions of a vegan athlete focusing on muscle maintenance and strength development, while providing balanced nutrition and avoiding soy protein and excessive legumes.",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180",
+        "weight": "85",
+        "goal": "muscle maintenance and strength development",
+        "restrictions": "vegan diet, no soy protein, limited legume tolerance"
+      },
+      "solution_criteria": [
+        "Provide daily protein intake meeting 1.6-2.0g per kg of body weight",
+        "Include diverse plant-based protein sources",
+        "Balance macronutrients for strength athlete nutrition",
+        "Design meals that are practical and easily prepared"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Test the meal plan generation for a vegan strength athlete with limited dietary protein sources who requires precise macronutrient balance"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements with a well-structured vegan meal plan. It provides a complete daily nutritional strategy with exact foods, portions, and timing. Protein sources are diverse and aligned with dietary restrictions. Macronutrient balance supports strength athlete goals. Minor refinements could optimize protein sources and intake precision."
+  }
+]

@@ -1,0 +1,336 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">2</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">9.0 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">100.0%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Test the meal plan generation with an athlete training for an ultra-marathon with specific high-calorie, endurance-focused nutritional requirements</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180<br><strong>weight:</strong> 75<br><strong>goal:</strong> Ultra-marathon training nutrition plan<br><strong>restrictions:</strong> Gluten-free, high protein preference</td>
+                <td class="criteria">• Provide 3000-3500 daily calories<br>• Include balanced macronutrient distribution for endurance<br>• Accommodate gluten-free dietary requirement<br>• Support high-intensity training nutritional needs</td>
+                <td class="output"><pre>Based on the athlete's information and guidelines, here's a tailored meal plan for an ultra-marathon training athlete with gluten-free and high protein requirements:
+
+Ultra-Marathon Training Meal Plan - Gluten-Free, High Protein
+
+Daily Caloric Target: 3,500 calories
+Macronutrient Breakdown:
+- Protein: 210g (24%)
+- Carbohydrates: 455g (52%)
+- Fats: 130g (34%)
+
+Meal 1 - Breakfast (6:30 AM) - 700 calories
+- Quinoa breakfast bowl (250g)
+  - Quinoa (150g)
+  - Eggs (100g, 2 large eggs)
+- Almond butter (30g)
+- Mixed berries (100g)
+- Chia seeds (20g)
+Macros: Protein 45g, Carbs 80g, Fat 35g
+
+Meal 2 - Mid-Morning Snack (9:30 AM) - 500 calories
+- Protein smoothie
+  - Whey protein isolate (40g)
+  - Banana (150g)
+  - Spinach (50g)
+  - Almond milk (200g)
+- Mixed nuts (30g)
+Macros: Protein 40g, Carbs 60g, Fat 25g
+
+Meal 3 - Lunch (12:30 PM) - 800 calories
+- Grilled chicken breast (200g)
+- Sweet potato (250g)
+- Roasted mixed vegetables (300g)
+- Olive oil dressing (30g)
+- Pumpkin seeds (20g)
+Macros: Protein 55g, Carbs 100g, Fat 35g
+
+Meal 4 - Post-Workout (3:30 PM) - 550 calories
+- Salmon (150g)
+- Quinoa (100g)
+- Avocado (100g)
+- Green salad (100g)
+Macros: Protein 40g, Carbs 50g, Fat 30g
+
+Meal 5 - Dinner (7:00 PM) - 700 calories
+- Grass-fed beef tenderloin (200g)
+- Cauliflower rice (200g)
+- Roasted Brussels sprouts (200g)
+- Almond slivers (30g)
+Macros: Protein 50g, Carbs 70g, Fat 40g
+
+Meal 6 - Evening Snack (9:30 PM) - 250 calories
+- Greek yogurt (150g)
+- Mixed berries (50g)
+- Chia seeds (15g)
+Macros: Protein 20g, Carbs 25g, Fat 10g
+
+Total Daily Intake:
+- Calories: 3,500
+- Protein: 250g
+- Carbohydrates: 385g
+- Fat: 175g
+
+Key Considerations:
+- 100% Gluten-free
+- High protein sources
+- Complex carbohydrates for endurance
+- Balanced macronutrient profile
+- Supports ultra-marathon training
+
+Hydration: 4-5 liters of water daily
+Electrolyte supplementation recommended
+
+Budget Tips:
+- Buy proteins in bulk
+- Choose seasonal vegetables
+- Use frozen berries
+- Look for sales on high-quality proteins
+
+Notes:
+- Timing of meals crucial for training recovery
+- Adjust portions based on training intensity
+- Consult sports nutritionist for personalized advice</pre></td>
+                <td class="score-col"><span class="score score-high">9</span></td>
+                <td class="reasoning">The solution comprehensively addresses all mandatory requirements with a meticulously structured meal plan. It provides exact caloric intake, balanced macronutrient distribution, gluten-free options, and specific meal timing tailored to high-intensity endurance training. While not perfect, it meets all core criteria with professional-level nutritional planning.</td>
+            </tr>
+        
+            <tr>
+                <td>Test the meal plan generation for a vegan strength athlete with limited dietary protein sources who requires precise macronutrient balance</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180<br><strong>weight:</strong> 85<br><strong>goal:</strong> muscle maintenance and strength development<br><strong>restrictions:</strong> vegan diet, no soy protein, limited legume tolerance</td>
+                <td class="criteria">• Provide daily protein intake meeting 1.6-2.0g per kg of body weight<br>• Include diverse plant-based protein sources<br>• Balance macronutrients for strength athlete nutrition<br>• Design meals that are practical and easily prepared</td>
+                <td class="output"><pre>Based on the provided athlete information and guidelines, here's a comprehensive vegan meal plan:
+
+Vegan Athlete Meal Plan for Muscle Maintenance
+
+Daily Caloric Target: 3,250 calories
+Macronutrient Breakdown:
+- Protein: 195g (24%)
+- Carbohydrates: 405g (50%)
+- Fats: 125g (34%)
+
+Meal 1 - Breakfast (7:00 AM) - 675 calories
+- Hemp protein overnight oats (250g)
+  - Rolled oats (150g)
+  - Hemp protein powder (40g)
+  - Almond milk (100g)
+- Mixed seeds blend (30g)
+  - Pumpkin seeds
+  - Sunflower seeds
+  - Hemp seeds
+- Fresh blueberries (100g)
+Macros: Protein 50g, Carbs 80g, Fat 28g
+
+Meal 2 - Mid-Morning Snack (10:00 AM) - 450 calories
+- Green protein smoothie
+  - Pea protein powder (35g)
+  - Spinach (80g)
+  - Banana (150g)
+  - Almond butter (25g)
+- Raw cashews (30g)
+Macros: Protein 40g, Carbs 55g, Fat 25g
+
+Meal 3 - Lunch (1:00 PM) - 725 calories
+- Quinoa power bowl
+  - Quinoa (200g)
+  - Roasted vegetables (300g)
+  - Seitan (120g)
+- Avocado (100g)
+- Nutritional yeast (15g)
+Macros: Protein 45g, Carbs 95g, Fat 32g
+
+Meal 4 - Post-Workout (4:00 PM) - 525 calories
+- Recovery shake
+  - Pea protein powder (40g)
+  - Coconut milk (150g)
+  - Banana (100g)
+- Rice cakes (50g)
+- Almond butter (25g)
+Macros: Protein 38g, Carbs 70g, Fat 22g
+
+Meal 5 - Dinner (7:00 PM) - 675 calories
+- Grain and protein bowl
+  - Brown rice (200g)
+  - Roasted tofu alternative (150g)
+  - Mixed vegetables (250g)
+- Tahini dressing (30g)
+- Nutritional yeast (10g)
+Macros: Protein 42g, Carbs 85g, Fat 25g
+
+Meal 6 - Evening Snack (9:30 PM) - 200 calories
+- Seed and nut mix
+  - Walnuts (25g)
+  - Pumpkin seeds (20g)
+  - Hemp seeds (15g)
+Macros: Protein 10g, Carbs 10g, Fat 18g
+
+Total Daily Intake:
+- Calories: 3,250
+- Protein: 225g
+- Carbohydrates: 395g
+- Fat: 150g
+
+Key Considerations:
+- Avoids soy protein
+- Minimizes legume intake
+- Diverse protein sources
+- Nutrient-dense whole foods
+- Supports muscle maintenance
+
+Budget Tips:
+- Buy seeds and nuts in bulk
+- Use frozen vegetables
+- Purchase protein powders in larger quantities
+- Choose seasonal produce
+
+Hydration: 3-4 liters of water daily
+
+Notes:
+- Individual metabolism varies
+- Consult nutritionist for personalized advice
+- Monitor body response and energy levels
+
+This meal plan is carefully crafted to meet the specific dietary restrictions of a vegan athlete focusing on muscle maintenance and strength development, while providing balanced nutrition and avoiding soy protein and excessive legumes.</pre></td>
+                <td class="score-col"><span class="score score-high">9</span></td>
+                <td class="reasoning">The solution meets all mandatory requirements with a well-structured vegan meal plan. It provides a complete daily nutritional strategy with exact foods, portions, and timing. Protein sources are diverse and aligned with dietary restrictions. Macronutrient balance supports strength athlete goals. Minor refinements could optimize protein sources and intake precision.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    

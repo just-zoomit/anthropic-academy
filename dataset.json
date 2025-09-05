@@ -1,0 +1,34 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "75",
+      "goal": "Ultra-marathon training nutrition plan",
+      "restrictions": "Gluten-free, high protein preference"
+    },
+    "solution_criteria": [
+      "Provide 3000-3500 daily calories",
+      "Include balanced macronutrient distribution for endurance",
+      "Accommodate gluten-free dietary requirement",
+      "Support high-intensity training nutritional needs"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Test the meal plan generation with an athlete training for an ultra-marathon with specific high-calorie, endurance-focused nutritional requirements"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "85",
+      "goal": "muscle maintenance and strength development",
+      "restrictions": "vegan diet, no soy protein, limited legume tolerance"
+    },
+    "solution_criteria": [
+      "Provide daily protein intake meeting 1.6-2.0g per kg of body weight",
+      "Include diverse plant-based protein sources",
+      "Balance macronutrients for strength athlete nutrition",
+      "Design meals that are practical and easily prepared"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Test the meal plan generation for a vegan strength athlete with limited dietary protein sources who requires precise macronutrient balance"
+  }
+]
